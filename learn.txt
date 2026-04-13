@@ -1,0 +1,16 @@
+pip install itsdangerous- this is used to send validation emails to users
+
+
+
+==============  implement a password reset froma backend api    =============
+User initiates password reset by providing their email.
+
+Server generates a time-limited secure token and stores it (temporarily).
+
+Server sends a password reset link (with the token) to the user via email.
+
+User clicks the link, which opens a frontend form where they enter a new password.
+
+Frontend sends the token + new password to the backend.
+
+Server validates the token and updates the password.
